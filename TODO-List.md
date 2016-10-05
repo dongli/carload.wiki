@@ -2,4 +2,4 @@ TODO List
 
 - Support upload image file (using `carrierwave`) [DONE]
 
-- Support upload plain file (e.g., PDF)
+- Support polymorphic relation based on `_id` and `_type` pair [DONE]
