@@ -1,0 +1,1 @@
+The associations are processed in pipeline style to isolate different processes.
